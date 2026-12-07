@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:20260805
+FROM docker.io/library/alpine:20261128
 
 LABEL org.opencontainers.image.source="https://github.com/chen-ky/samba/"
 LABEL org.opencontainers.image.licenses="MIT"
